@@ -10,6 +10,8 @@ import matplotlib.pyplot as plt
 from train import CNN
 
 
+import utils.transport
+import utils.session
 def main():
     with open("params.yaml", "r") as f:
         params = yaml.safe_load(f)
